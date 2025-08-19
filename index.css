@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.header-center {
+    margin-left: 200px;
+    display: flex;
+    justify-content: center;
+    font-size: 14px;
+    
+}
+
+.header-center nav{
+    display: flex;
+    gap: 20px;
+}
+
+.header-right {
+    margin-right: 250px
+}
+
+.header .logo {
+    margin-left: 200px;
+    font-weight: bold;
+    font-size: 18px;
+    color: blue;
+}
+
+.header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: gray;
+    font-weight: 500;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(to bottom, white 0%, rgba(255,255,255,0) 50%), /* 위쪽 흰색 → 점점 투명 */
+        url('https://static.toss.im/assets/homepage/newtossim/new_main.png'); /* 원래 이미지 */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.main-text {
+    text-align: center;
+    padding-top:100px;
+    font-weight: bold;
+    font-size: 60px;
+}
+
+.main-button {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.main-button .button-custom{
+    display: inline;
+    font-weight: bold;
+    border-radius: 10px;
+    border-style: none;
+    color: white;
+    background-color: rgb(50, 47, 47, 0.8);
+    width: 150px;
+    height: 50px;
+    font-size: 25px;
+}
+
+.main-button .main-button-down {
+    display: inline-block;
+    margin-top: 190px;
+    border: none;
+    background-color: transparent;
+}
+
+.main-button img{
+    width:150px;
+    height:50px;
+    opacity: 0.2;
+}
+
+.second-page{
+    text-align: center;
+    background-color: rgb(249, 250, 251);
+    font-weight: bold;
+    font-size: 30px;
+    padding-top: 250px;
+    padding-bottom: 300px;
+}
+
+div p{
+    margin-top:10px;
+}
+
+
