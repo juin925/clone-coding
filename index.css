@@ -7,6 +7,8 @@
 
 .header {
     display: flex;
+    position: fixed;
+    background-color: white;
     justify-content: space-between;
     align-items: center;
     padding: 15px;
@@ -26,14 +28,21 @@
 }
 
 .header-right {
-    margin-right: 250px
+    margin-right: 280px;
+    margin-left: 69px;
 }
 
 .header .logo {
     margin-left: 200px;
     font-weight: bold;
     font-size: 18px;
-    color: blue;
+}
+
+.logo img{
+    position: relative;
+    top: 3px;
+    width: 70px;
+    height: 20px;
 }
 
 .header nav a {
