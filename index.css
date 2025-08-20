@@ -7,36 +7,41 @@
 
 .header {
     display: flex;
+    width: 100%;              /* 헤더 폭 100% */
+    height: 70px;
     position: fixed;
     background-color: white;
     justify-content: space-between;
     align-items: center;
-    padding: 15px;
+    padding: 0 50px;          /* 좌우 여백만 */
+    box-sizing: border-box;
 }
 
 .header-center {
-    margin-left: 200px;
     display: flex;
     justify-content: center;
-    font-size: 14px;
-    
+    flex: 10;                   /* 가운데 메뉴 공간 넓게 */
 }
 
-.header-center nav{
+.header-center nav {
     display: flex;
     gap: 20px;
+    flex-wrap: wrap;          /* 메뉴가 세로로 쌓이지 않도록 */
 }
 
 .header-right {
-    margin-right: 280px;
-    margin-left: 69px;
+    display: flex;
+    justify-content: flex-end;
+    flex: 1;
 }
 
 .header .logo {
-    margin-left: 200px;
+    display: flex;
     font-weight: bold;
     font-size: 18px;
+    flex: 1;
 }
+
 
 .logo img{
     position: relative;
@@ -56,7 +61,7 @@ main {
     width: 100%;
     height: 100%;
     background-image: 
-        linear-gradient(to bottom, white 0%, rgba(255,255,255,0) 50%), /* 위쪽 흰색 → 점점 투명 */
+        linear-gradient(to bottom, white 0%, rgba(255,255,255,0) 70%), /* 위쪽 흰색 → 점점 투명 */
         url('https://static.toss.im/assets/homepage/newtossim/new_main.png'); /* 원래 이미지 */
     background-repeat: no-repeat;
     background-position: center;
@@ -65,7 +70,7 @@ main {
 
 .main-text {
     text-align: center;
-    padding-top:100px;
+    padding-top:170px;
     font-weight: bold;
     font-size: 60px;
 }
@@ -89,7 +94,7 @@ main {
 
 .main-button .main-button-down {
     display: inline-block;
-    margin-top: 190px;
+    margin-top: 170px;
     border: none;
     background-color: transparent;
 }
